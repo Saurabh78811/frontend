@@ -6,6 +6,7 @@ import Cart from './pages/Cart'
 import ContactPage from './pages/ContactPage'
 import Register from './components/Register'
 import AboutPage from './pages/AboutPage'
+import PrivateRout from './components/privateRout/PrivateRout'
 
 const App = () => {
   return (
@@ -13,7 +14,11 @@ const App = () => {
     <Routes>
       <Route path='/' element={<Home/>}/>
       <Route path='/menu' element={<Menu/>}/>
-      <Route path='/cart' element={<Cart/>}/>
+      <Route path='/cart' element={
+        <PrivateRout>
+          <Cart/>
+        </PrivateRout>
+      }/>
       <Route path='/about' element={<AboutPage/>}/>
       <Route path='/contact' element={<ContactPage/>}/>
       <Route path='/login' element={<Home/>}/>

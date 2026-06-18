@@ -210,7 +210,7 @@ const Nav = () => {
             )}
             {/* Login/Logout Button */}
             {showLoginModal && (
-                <div className="flex inset-0 bg-black/60 flex items-center justify-center z-50 p-4 ">
+                <div className="flexd inset-0 bg-black/60 flex items-center justify-center z-50 p-4 ">
                     <div className='bg-gradient-to-r from-[#2D1B0E] to-[#4a372a] rounded-xl p-6 w-full max-w-[480px] relative border-4 border-amber-700/30 shadow-[0_0_30px] shadow-amber-500/30'>
                     <button onClick={() => navigate("/")}
                         className="absolute top-2 right-2 text-amber-500 hover:text-amber-300 text-2xl ">
